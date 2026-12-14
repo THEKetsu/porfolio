@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Parcours Professionnel - Quentin BENDER",
     description: "Ingénieur DevSecOps chez Thales avec expertise en automatisation, IA et observabilité.",
-    url: "https://quentinbender.github.io/porfolio/career",
+    url: "https://theketsu.github.io/porfolio/career",
     type: "profile",
   },
 };

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact - Quentin BENDER",
     description: "Ingénieur DevSecOps @ Thales - Expert en automatisation CI/CD et solutions IA.",
-    url: "https://quentinbender.github.io/porfolio/contact",
+    url: "https://theketsu.github.io/porfolio/contact",
     type: "website",
   },
 };

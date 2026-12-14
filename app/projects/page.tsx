@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mes Projets - Quentin BENDER",
     description: "Découvrez mes projets en développement web, cybersécurité, automatisation avec N8n et solutions IA.",
-    url: "https://quentinbender.github.io/porfolio/projects",
+    url: "https://theketsu.github.io/porfolio/projects",
     type: "website",
   },
 };
