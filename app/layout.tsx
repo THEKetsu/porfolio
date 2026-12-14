@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     siteName: "Quentin BENDER Portfolio",
     images: [
       {
-        url: "https://avatars.githubusercontent.com/u/32210803?v=4",
+        url: "https://avatars.githubusercontent.com/u/104614980?v=4",
         width: 500,
         height: 500,
         alt: "Quentin BENDER - DevSecOps Engineer",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Quentin BENDER - Ingénieur DevSecOps",
     description: "Portfolio professionnel - DevSecOps & Cybersécurité",
-    images: ["https://avatars.githubusercontent.com/u/32210803?v=4"],
+    images: ["https://avatars.githubusercontent.com/u/104614980?v=4"],
   },
   verification: {
     google: 'google-site-verification-code-here',
@@ -84,10 +84,10 @@ export default function RootLayout({
               "jobTitle": "Ingénieur DevSecOps",
               "description": "Ingénieur DevSecOps spécialisé en cybersécurité, développement web et automatisation",
               "url": "https://quentinbender.github.io/porfolio",
-              "image": "https://avatars.githubusercontent.com/u/32210803?v=4",
+              "image": "https://avatars.githubusercontent.com/u/104614980?v=4",
               "email": "mailto:quentin.bender@outlook.fr",
               "sameAs": [
-                "https://github.com/quentinbender",
+                "https://github.com/THEKetsu",
                 "https://www.linkedin.com/in/quentin-bender-8252241b8"
               ],
               "knowsAbout": [

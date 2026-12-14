@@ -24,7 +24,7 @@ export default function ContactView() {
     const channels = [
         { icon: <FiMail />, label: t('contact.email'), value: EMAIL, href: `mailto:${EMAIL}` },
         { icon: <FiLinkedin />, label: t('contact.linkedin'), value: 'quentin-bender', href: 'https://www.linkedin.com/in/quentin-bender-8252241b8', external: true },
-        { icon: <FiGithub />, label: 'GitHub', value: 'quentinbender', href: 'https://github.com/quentinbender', external: true },
+        { icon: <FiGithub />, label: 'GitHub', value: 'THEKetsu', href: 'https://github.com/THEKetsu', external: true },
     ];
 
     return (

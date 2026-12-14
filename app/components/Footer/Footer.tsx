@@ -15,7 +15,7 @@ export default function Footer() {
   const links = [
     { href: 'mailto:bender.quent@outlook.fr', label: 'Email', icon: <FiMail /> },
     { href: 'https://www.linkedin.com/in/quentin-bender-8252241b8', label: 'LinkedIn', icon: <FiLinkedin />, external: true },
-    { href: 'https://github.com/quentinbender', label: 'GitHub', icon: <FiGithub />, external: true },
+    { href: 'https://github.com/THEKetsu', label: 'GitHub', icon: <FiGithub />, external: true },
   ];
 
   return (
