@@ -5,10 +5,9 @@ import Footer from "./components/Footer/Footer";
 import { AnimatePresence } from "framer-motion";
 import { LanguageProvider } from "../contexts/LanguageContext";
 import LanguageDetector from "./components/LanguageDetector/LanguageDetector";
-import FloatingLanguageToggle from "./components/FloatingLanguageToggle/FloatingLanguageToggle";
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://quentinbender.github.io/porfolio'),
+  metadataBase: new URL('https://theketsu.github.io/porfolio'),
   title: {
     default: "Quentin BENDER - Ingénieur DevSecOps & Cybersécurité",
     template: "%s | Quentin BENDER"
@@ -38,11 +37,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Quentin BENDER - Ingénieur DevSecOps & Cybersécurité",
     description: "Ingénieur DevSecOps chez Thales - Expert en automatisation CI/CD, solutions IA (RAG, chatbots) et observabilité Cloud.",
-    url: "https://quentinbender.github.io/porfolio",
+    url: "https://theketsu.github.io/porfolio",
     siteName: "Quentin BENDER Portfolio",
     images: [
       {
-        url: "https://avatars.githubusercontent.com/u/32210803?v=4",
+        url: "https://avatars.githubusercontent.com/u/104614980?v=4",
         width: 500,
         height: 500,
         alt: "Quentin BENDER - DevSecOps Engineer",
@@ -56,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Quentin BENDER - Ingénieur DevSecOps",
     description: "Portfolio professionnel - DevSecOps & Cybersécurité",
-    images: ["https://avatars.githubusercontent.com/u/32210803?v=4"],
+    images: ["https://avatars.githubusercontent.com/u/104614980?v=4"],
   },
   verification: {
     google: 'google-site-verification-code-here',
@@ -71,10 +70,10 @@ export default function RootLayout({
   return (
     <html lang="fr"  suppressHydrationWarning={true}>
       <head>
-        <link rel="canonical" href="https://quentinbender.github.io/porfolio" />
+        <link rel="canonical" href="https://theketsu.github.io/porfolio" />
         <link rel="manifest" href="/porfolio/manifest.json" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
+        <meta name="theme-color" content="#08090b" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -84,11 +83,11 @@ export default function RootLayout({
               "name": "Quentin BENDER",
               "jobTitle": "Ingénieur DevSecOps",
               "description": "Ingénieur DevSecOps spécialisé en cybersécurité, développement web et automatisation",
-              "url": "https://quentinbender.github.io/porfolio",
-              "image": "https://avatars.githubusercontent.com/u/32210803?v=4",
+              "url": "https://theketsu.github.io/porfolio",
+              "image": "https://avatars.githubusercontent.com/u/104614980?v=4",
               "email": "mailto:quentin.bender@outlook.fr",
               "sameAs": [
-                "https://github.com/quentinbender",
+                "https://github.com/THEKetsu",
                 "https://www.linkedin.com/in/quentin-bender-8252241b8"
               ],
               "knowsAbout": [
@@ -124,7 +123,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "WebSite",
               "name": "Quentin BENDER Portfolio",
-              "url": "https://quentinbender.github.io/porfolio",
+              "url": "https://theketsu.github.io/porfolio",
               "description": "Portfolio professionnel de Quentin BENDER, Ingénieur DevSecOps",
               "inLanguage": ["fr-FR", "en-US"],
               "author": {
@@ -138,13 +137,12 @@ export default function RootLayout({
       <body>
         <LanguageProvider>
           <LanguageDetector />
-          <FloatingLanguageToggle />
-          <div className="container">
+          <Navbar />
+          <main className="container">
             <AnimatePresence mode="wait" initial={false}>
               {children}
             </AnimatePresence>
-          </div>
-          <Navbar />
+          </main>
           <Footer />
         </LanguageProvider>
       </body>

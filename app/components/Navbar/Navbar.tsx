@@ -1,38 +1,73 @@
 'use client';
-import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import styles from "./Navbar.module.css";
-import { FaHome, FaUser, FaBriefcase, FaEnvelope, FaCogs } from "react-icons/fa";
+import { FiHome, FiBriefcase, FiLayers, FiMail } from "react-icons/fi";
 import { useLanguage } from "../../../contexts/LanguageContext";
+import LanguageToggle from "../LanguageToggle/LanguageToggle";
 
 const Navbar = () => {
-  const [active, setActive] = useState("");
+  const pathname = usePathname();
   const { t } = useLanguage();
 
+  const items = [
+    { href: "/", icon: <FiHome />, label: t('nav.home') },
+    { href: "/career", icon: <FiBriefcase />, label: t('nav.career') },
+    { href: "/projects", icon: <FiLayers />, label: t('nav.projects') },
+    { href: "/contact", icon: <FiMail />, label: t('nav.contact') },
+  ];
+
+  const isActive = (href: string) => {
+    const current = (pathname || '/').replace(/\/$/, '') || '/';
+    return href === '/' ? current === '/' : current.startsWith(href);
+  };
+
   return (
-    <nav className={styles.navbar}>
-      <ul className={styles.navList}>
-        {[
-          { href: "/", icon: <FaHome />, label: t('nav.home') },
-          { href: "/career", icon: <FaBriefcase />, label: t('nav.career') },
-          { href: "/projects", icon: <FaUser />, label: t('nav.projects') },
-          // { href: "/ai-tools", icon: <FaCogs />, label: t('nav.services') },
-          { href: "/contact", icon: <FaEnvelope />, label: t('nav.contact') },
-        ].map((item) => (
-          <li key={item.href} className={styles.navItem}>
-            <Link 
-              href={item.href} 
-              className={`${styles.navLink} ${active === item.href ? styles.active : ""}`}
-              onClick={() => setActive(item.href)}
-              prefetch={true}
-            >
-              <span className={styles.navIcon}>{item.icon}</span>
-              {item.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </nav>
+    <>
+      <header className={styles.header}>
+        <div className={styles.inner}>
+          <Link href="/" className={styles.brand} aria-label="Quentin BENDER">
+            <span className={styles.brandMark}>QB</span>
+            <span className={styles.brandName}>Quentin Bender</span>
+          </Link>
+
+          <nav className={styles.desktopNav} aria-label="Main">
+            <ul className={styles.navList}>
+              {items.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className={`${styles.navLink} ${isActive(item.href) ? styles.active : ""}`}
+                    aria-current={isActive(item.href) ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <LanguageToggle />
+        </div>
+      </header>
+
+      <nav className={styles.mobileNav} aria-label="Mobile">
+        <ul className={styles.mobileList}>
+          {items.map((item) => (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                className={`${styles.mobileLink} ${isActive(item.href) ? styles.active : ""}`}
+                aria-current={isActive(item.href) ? 'page' : undefined}
+              >
+                <span className={styles.mobileIcon}>{item.icon}</span>
+                <span>{item.label}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </>
   );
 };
 

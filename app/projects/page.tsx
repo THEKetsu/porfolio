@@ -1,7 +1,5 @@
 import React from 'react';
-import NavProject from '../components/NavProject/NavProject';
-import styles from '../projects/Projects.module.css';
-import PageTransition from '../components/PageTransition/PageTransition';
+import ProjectsClient from './ProjectsClient';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -13,17 +11,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mes Projets - Quentin BENDER",
     description: "Découvrez mes projets en développement web, cybersécurité, automatisation avec N8n et solutions IA.",
-    url: "https://quentinbender.github.io/porfolio/projects",
+    url: "https://theketsu.github.io/porfolio/projects",
     type: "website",
   },
 };
 
-export default function Project(){
-    return (
-        <PageTransition>
-            <div className={styles.container}>
-                <NavProject />
-            </div>
-        </PageTransition>
-    );
+export default function Project() {
+    return <ProjectsClient />;
 }
