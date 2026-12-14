@@ -1,39 +1,29 @@
 .languageToggle {
-    display: flex;
-    gap: 0.5rem;
-    align-items: center;
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
 }
 
 .langButton {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 8px;
-    color: rgba(255, 255, 255, 0.7);
-    padding: 0.5rem 0.8rem;
-    font-size: 0.8rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    font-family: inherit;
+  padding: 0.3rem 0.7rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease;
 }
 
 .langButton:hover {
-    background: rgba(255, 255, 255, 0.2);
-    color: white;
-    transform: translateY(-1px);
+  color: var(--text);
 }
 
 .langButton.active {
-    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
-    color: white;
-    border-color: rgba(59, 130, 246, 0.5);
-    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
-}
-
-@media (max-width: 768px) {
-    .langButton {
-        padding: 0.4rem 0.6rem;
-        font-size: 0.75rem;
-    }
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text);
 }

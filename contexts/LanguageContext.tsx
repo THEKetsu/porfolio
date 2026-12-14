@@ -71,6 +71,49 @@ const translations = {
         'timeline.stage.company': 'Thales SIX CDS & ThereSIS - Palaiseau',
         'timeline.stage.description': 'Développement d\'un système d\'étiquetage des données (Data-Centric Security conforme STANAG). Intégration de technologies de signature numérique avancées. Technologies: Rust, PKCS11, GitLab, Windows, GUI',
 
+        // Home (refonte)
+        'home.status': 'En poste chez Thales · Gémenos, France',
+        'home.headline': 'Je sécurise et automatise la livraison logicielle.',
+        'home.career': 'Voir mon parcours',
+        'home.stats.years': 'ans chez Thales',
+        'home.stats.sites': 'sites supervisés en observabilité',
+        'home.stats.roles': 'postes, du stage au CDI',
+        'home.expertise.eyebrow': 'Expertise',
+        'home.expertise.title': 'Ce que j\'apporte à une équipe',
+        'home.expertise.devsecops.title': 'DevSecOps & CI/CD',
+        'home.expertise.devsecops.text': 'Pipelines GitLab CI sécurisés, conteneurisation et adoption des pratiques DevSecOps à l\'échelle d\'une ingénierie produit.',
+        'home.expertise.ai.title': 'IA appliquée',
+        'home.expertise.ai.text': 'Évaluation et intégration d\'assistants de code, chatbots et solutions RAG pour accélérer les équipes et la documentation.',
+        'home.expertise.obs.title': 'Observabilité & Cloud',
+        'home.expertise.obs.text': 'Supervision temps réel (Datadog, MQTT, TSDB), déploiements Azure et Kubernetes automatisés avec Ansible.',
+        'home.stack.title': 'Stack du quotidien',
+
+        // Career (refonte)
+        'career.eyebrow': 'Parcours',
+        'career.title': 'Expérience professionnelle',
+        'career.lead': 'Quatre étapes chez Thales, du développement sécurisé en Rust jusqu\'au pilotage de l\'adoption DevSecOps.',
+        'career.current': 'Actuel',
+        'timeline.cdi.date': 'Oct. 2025 — Aujourd\'hui',
+        'timeline.po.date': 'Oct. 2024 — Sept. 2025',
+        'timeline.apprenti.date': 'Oct. 2023 — Sept. 2024',
+        'timeline.stage.date': 'Juin 2023 — Sept. 2023',
+
+        // Projects (refonte)
+        'projects.eyebrow': 'Projets',
+        'projects.title': 'Réalisations sélectionnées',
+        'projects.lead': 'Des plateformes web aux passerelles sécurisées, une sélection de projets menés en équipe ou en collaboration.',
+        'projects.rct.description': 'Application web React Native réalisée avec le club du RCT pour écrire et partager des scénarios de stratégie animés.',
+        'projects.bifrost.description': 'Passerelle sécurisée permettant de connecter les services d\'un fournisseur cloud aux services internes de l\'entreprise.',
+        'projects.seaops.description': 'Plateforme de réservation d\'exercices maritimes pour l\'ensemble de la flotte, en collaboration avec la Marine nationale.',
+
+        // Contact (refonte)
+        'contact.eyebrow': 'Contact',
+        'contact.lead': 'Un projet DevSecOps, une question sur l\'automatisation ou l\'IA ? Écrivez-moi, je réponds rapidement.',
+        'contact.location': 'Localisation',
+        'contact.locationValue': 'Gémenos, France',
+        'contact.form.title': 'Envoyer un message',
+        'contact.form.hint': 'Le message s\'ouvre dans votre client mail.',
+
         // Footer
         'footer.about.title': 'À propos',
         'footer.about.bio': 'Ingénieur DevSecOps chez Thales, passionné par l\'automatisation CI/CD, la sécurité et l\'IA. Expert en solutions d\'observabilité et intégration de technologies RAG.',
@@ -86,7 +129,8 @@ const translations = {
         'footer.contact.linkedin': 'LinkedIn',
         'footer.contact.github': 'GitHub',
         'footer.copyright': '© {year} Quentin BENDER. Tous droits réservés.',
-        'footer.availability': 'Ingénieur DevSecOps @ Thales'
+        'footer.availability': 'Ingénieur DevSecOps @ Thales',
+        'footer.backToTop': 'Retour en haut'
     },
     en: {
         // Navigation
@@ -149,6 +193,49 @@ const translations = {
         'timeline.stage.company': 'Thales SIX CDS & ThereSIS - Palaiseau',
         'timeline.stage.description': 'Developing data labeling system (STANAG-compliant Data-Centric Security). Integrating advanced digital signature technologies. Technologies: Rust, PKCS11, GitLab, Windows, GUI',
 
+        // Home (redesign)
+        'home.status': 'Currently at Thales · Gémenos, France',
+        'home.headline': 'I secure and automate software delivery.',
+        'home.career': 'View my career',
+        'home.stats.years': 'years at Thales',
+        'home.stats.sites': 'sites under observability',
+        'home.stats.roles': 'roles, from intern to permanent',
+        'home.expertise.eyebrow': 'Expertise',
+        'home.expertise.title': 'What I bring to a team',
+        'home.expertise.devsecops.title': 'DevSecOps & CI/CD',
+        'home.expertise.devsecops.text': 'Secure GitLab CI pipelines, containerization and DevSecOps adoption across a product engineering organization.',
+        'home.expertise.ai.title': 'Applied AI',
+        'home.expertise.ai.text': 'Evaluating and integrating code assistants, chatbots and RAG solutions to speed up teams and documentation.',
+        'home.expertise.obs.title': 'Observability & Cloud',
+        'home.expertise.obs.text': 'Real-time monitoring (Datadog, MQTT, TSDB), Azure and Kubernetes deployments automated with Ansible.',
+        'home.stack.title': 'Everyday stack',
+
+        // Career (redesign)
+        'career.eyebrow': 'Career',
+        'career.title': 'Professional experience',
+        'career.lead': 'Four steps at Thales, from secure development in Rust to leading DevSecOps adoption.',
+        'career.current': 'Current',
+        'timeline.cdi.date': 'Oct. 2025 — Present',
+        'timeline.po.date': 'Oct. 2024 — Sept. 2025',
+        'timeline.apprenti.date': 'Oct. 2023 — Sept. 2024',
+        'timeline.stage.date': 'June 2023 — Sept. 2023',
+
+        // Projects (redesign)
+        'projects.eyebrow': 'Projects',
+        'projects.title': 'Selected work',
+        'projects.lead': 'From web platforms to secure gateways, a selection of projects built in teams or in partnership.',
+        'projects.rct.description': 'React Native web application built with the RCT club to write and share animated strategy scenarios.',
+        'projects.bifrost.description': 'Secure gateway connecting services from a cloud provider to the company\'s internal services.',
+        'projects.seaops.description': 'Maritime exercise booking platform for the entire fleet, built in partnership with the French Navy.',
+
+        // Contact (redesign)
+        'contact.eyebrow': 'Contact',
+        'contact.lead': 'A DevSecOps project, a question about automation or AI? Drop me a line, I reply quickly.',
+        'contact.location': 'Location',
+        'contact.locationValue': 'Gémenos, France',
+        'contact.form.title': 'Send a message',
+        'contact.form.hint': 'The message opens in your mail client.',
+
         // Footer
         'footer.about.title': 'About',
         'footer.about.bio': 'DevSecOps Engineer at Thales, passionate about CI/CD automation, security and AI. Expert in observability solutions and RAG technology integration.',
@@ -164,7 +251,8 @@ const translations = {
         'footer.contact.linkedin': 'LinkedIn',
         'footer.contact.github': 'GitHub',
         'footer.copyright': '© {year} Quentin BENDER. All rights reserved.',
-        'footer.availability': 'DevSecOps Engineer @ Thales'
+        'footer.availability': 'DevSecOps Engineer @ Thales',
+        'footer.backToTop': 'Back to top'
     }
 };
 

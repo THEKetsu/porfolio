@@ -1,7 +1,5 @@
 import React from 'react';
-import NavProject from '../components/NavProject/NavProject';
-import styles from '../projects/Projects.module.css';
-import PageTransition from '../components/PageTransition/PageTransition';
+import ProjectsClient from './ProjectsClient';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -18,12 +16,6 @@ export const metadata: Metadata = {
   },
 };
 
-export default function Project(){
-    return (
-        <PageTransition>
-            <div className={styles.container}>
-                <NavProject />
-            </div>
-        </PageTransition>
-    );
+export default function Project() {
+    return <ProjectsClient />;
 }

@@ -5,7 +5,6 @@ import Footer from "./components/Footer/Footer";
 import { AnimatePresence } from "framer-motion";
 import { LanguageProvider } from "../contexts/LanguageContext";
 import LanguageDetector from "./components/LanguageDetector/LanguageDetector";
-import FloatingLanguageToggle from "./components/FloatingLanguageToggle/FloatingLanguageToggle";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://quentinbender.github.io/porfolio'),
@@ -74,7 +73,7 @@ export default function RootLayout({
         <link rel="canonical" href="https://quentinbender.github.io/porfolio" />
         <link rel="manifest" href="/porfolio/manifest.json" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
+        <meta name="theme-color" content="#08090b" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -138,13 +137,12 @@ export default function RootLayout({
       <body>
         <LanguageProvider>
           <LanguageDetector />
-          <FloatingLanguageToggle />
-          <div className="container">
+          <Navbar />
+          <main className="container">
             <AnimatePresence mode="wait" initial={false}>
               {children}
             </AnimatePresence>
-          </div>
-          <Navbar />
+          </main>
           <Footer />
         </LanguageProvider>
       </body>
